@@ -42,7 +42,7 @@
             layout:       "dos-columnas", // "dos-columnas" | "una-columna"
             aportes:      "lista",        // "lista" | "acordeon" | "tarjetas"
             lateralFijo:  false,          // lectura natural de aportes y citas
-            ramasEnHero:  true,           // etiquetas de ramas bajo el resumen
+        ramasEnHero:  false,          // las ramas se desarrollan en Aportes
             metadatosBajoFoto: true,      // profesión, nacionalidad y fechas
             paginaCitas: null             // activar cuando exista la página general de citas
         },
@@ -320,8 +320,9 @@
         const aportes = (fichas[nombre] && fichas[nombre].aportes) || [];
         if (aportes.length === 0) return null;
 
-        const s = seccion("aportes", "Aportes principales",
-            "Por rama del conocimiento.");
+        const unico = aportes.length === 1;
+        const s = seccion("aportes", unico ? "Aporte destacado" : "Aportes principales",
+            unico ? "" : "Por rama del conocimiento.");
 
         const caja = h("div", `aut-aportes aut-aportes--${CONFIG.perfil.aportes}`);
 
@@ -337,11 +338,9 @@
                 d.append(sm, h("p", "aut-aporte-texto", a.texto));
                 caja.append(d);
             } else {
-                const d = h("article", "aut-aporte");
-                d.append(
-                    h("h3", "aut-aporte-rama", a.rama),
-                    h("p", "aut-aporte-texto", a.texto)
-                );
+                const d = h("article", `aut-aporte${unico ? " aut-aporte--simple" : ""}`);
+                if (!unico) d.append(h("h3", "aut-aporte-rama", a.rama));
+                d.append(h("p", "aut-aporte-texto", a.texto));
                 caja.append(d);
             }
         });
@@ -379,10 +378,19 @@
             if (disponible) {
                 const enlace = h("a", "aut-obra-cuerpo aut-obra-cuerpo--enlace");
                 enlace.href = `recurso.html?id=${encodeURIComponent(enArchivo.id)}`;
-                enlace.append(
+                const contenido = h("span", "aut-obra-info");
+                contenido.append(
                     h("span", "aut-obra-titulo aut-obra-enlace", o.titulo),
                     h("span", "aut-obra-marca", "Disponible en Códice")
                 );
+                if (enArchivo.portada) {
+                    const portada = h("img", "aut-obra-portada");
+                    portada.src = enArchivo.portada;
+                    portada.alt = `Portada de ${enArchivo.titulo || o.titulo}`;
+                    portada.loading = "lazy";
+                    enlace.append(portada);
+                }
+                enlace.append(contenido);
                 li.append(enlace);
             } else {
                 const cuerpo = h("div", "aut-obra-cuerpo");
@@ -656,11 +664,14 @@
 
         const afines = nombres
             .filter(n => n !== nombre)
-            .map(n => ({
+            .map((n, orden) => ({
                 n,
+                orden,
                 comunes: ramasDe(n).filter(r => mias.includes(norm(r)))
             }))
-            .filter(x => x.comunes.length > 0);
+            .filter(x => x.comunes.length > 0)
+            .sort((a, b) => b.comunes.length - a.comunes.length || a.orden - b.orden)
+            .slice(0, 5);
 
         if (afines.length === 0) return null;
 
@@ -714,61 +725,46 @@
             document.createTextNode("Autores")
         );
 
-        /* Cabecera: identidad a la izquierda, obras a la derecha */
+        /* Cabecera: identidad, retrato, datos y resumen son piezas separadas
+           para que el móvil pueda reordenarlas sin comprimir la foto. */
         const hero = h("header", "aut-hero");
-        const identidad = h("div", "aut-identidad");
-
-        if (CONFIG.foto.mostrar) {
-            const col = h("div", "aut-hero-foto");
-            col.append(crearFoto(nombre, ficha, "aut-foto--hero"));
-            const credito = creditoReal(ficha);
-            if (credito) col.append(h("p", "aut-foto-credito", credito));
-
-            if (CONFIG.perfil.metadatosBajoFoto) {
-                const datos = h("dl", "aut-ficha-metadatos");
-                const profesiones = Array.isArray(ficha.profesiones)
-                    ? ficha.profesiones.join(" · ")
-                    : ficha.profesion;
-                const nacionalidad = ficha.nacionalidad;
-                const periodo = fechas(ficha).replace(/^n\. /, "");
-                const nacionalidadYVida = [nacionalidad, periodo].filter(Boolean).join(" · ");
-                [
-                    ["Profesión", profesiones],
-                    [
-                        nacionalidad && periodo ? "Nacionalidad · vida" : nacionalidad ? "Nacionalidad" : "Vida",
-                        nacionalidadYVida || periodo
-                    ]
-                ].filter(([, valor]) => valor).forEach(([etiqueta, valor]) => {
-                    const fila = h("div", "aut-ficha-dato");
-                    fila.append(h("dt", "aut-ficha-etiqueta", etiqueta));
-                    fila.append(h("dd", "aut-ficha-valor", valor));
-                    datos.append(fila);
-                });
-                if (datos.children.length) col.append(datos);
-            }
-
-            identidad.append(col);
-        }
-
-        const texto = h("div", "aut-hero-texto");
+        const titulo = h("div", "aut-hero-titulo");
         const contexto = h("div", "aut-hero-contexto");
         contexto.append(
             h("p", "eyebrow", "FICHA DE AUTOR"),
             volver
         );
-        texto.append(contexto);
-        texto.append(h("h1", "aut-nombre", nombre));
+        titulo.append(contexto, h("h1", "aut-nombre", nombre));
+        hero.append(titulo);
 
-        if (ficha.resumen) texto.append(h("p", "aut-resumen", ficha.resumen));
-
-        if (CONFIG.perfil.ramasEnHero) {
-            const ramas = ramasDe(nombre);
-            if (ramas.length) {
-                const ul = h("ul", "aut-ramas");
-                ramas.forEach(r => ul.append(h("li", "aut-rama", r)));
-                texto.append(ul);
-            }
+        if (CONFIG.foto.mostrar) {
+            const foto = h("div", "aut-hero-foto");
+            foto.append(crearFoto(nombre, ficha, "aut-foto--hero"));
+            const credito = creditoReal(ficha);
+            if (credito) foto.append(h("p", "aut-foto-credito", credito));
+            hero.append(foto);
         }
+
+        if (CONFIG.perfil.metadatosBajoFoto) {
+            const datos = h("dl", "aut-ficha-metadatos");
+            const profesiones = Array.isArray(ficha.profesiones)
+                ? ficha.profesiones.join(" · ")
+                : ficha.profesion;
+            [
+                ["Profesión", profesiones],
+                ["Nacionalidad", ficha.nacionalidad],
+                ["Vida", fechas(ficha)]
+            ].filter(([, valor]) => valor).forEach(([etiqueta, valor]) => {
+                const fila = h("div", "aut-ficha-dato");
+                fila.append(h("dt", "aut-ficha-etiqueta", etiqueta));
+                fila.append(h("dd", "aut-ficha-valor", valor));
+                datos.append(fila);
+            });
+            if (datos.children.length) hero.append(datos);
+        }
+
+        const texto = h("div", "aut-hero-contenido");
+        if (ficha.resumen) texto.append(h("p", "aut-resumen", ficha.resumen));
 
         /* Acción externa: abre fuentes o, si no existen, Wikipedia */
         const acciones = h("div", "aut-acciones");
@@ -786,8 +782,7 @@
         }
         if (acciones.children.length) texto.append(acciones);
 
-        identidad.append(texto);
-        hero.append(identidad);
+        hero.append(texto);
 
         const obrasCol = h("aside", "aut-hero-obras");
         obrasCol.setAttribute("aria-label", `Obras de ${nombre}`);
@@ -796,6 +791,7 @@
             if (nodo) obrasCol.append(nodo);
         }
         if (obrasCol.children.length) hero.append(obrasCol);
+        else hero.classList.add("sin-obras");
 
         /* Segunda franja: aportes a la izquierda, citas a la derecha */
         const cuerpo = h("div", "aut-cuerpo");
@@ -804,7 +800,7 @@
 
         Object.keys(CONFIG.secciones).forEach(id => {
             const cfg = CONFIG.secciones[id];
-            if (id === "obras") return;
+            if (id === "obras" || id === "mas") return;
             if (!cfg.on || !CONSTRUCTORES[id]) return;
             const nodo = CONSTRUCTORES[id](nombre);
             if (!nodo) return;
@@ -813,8 +809,12 @@
         });
 
         cuerpo.append(principal);
-        if (lateral.children.length) cuerpo.append(lateral);
-        else cuerpo.classList.add("sin-lateral");
+        if (lateral.children.length < 2) {
+            Array.from(lateral.children).forEach(nodo => principal.append(nodo));
+            cuerpo.classList.add("sin-lateral");
+        } else {
+            cuerpo.append(lateral);
+        }
 
         /* Anterior / siguiente */
         const idx = nombres.indexOf(nombre);
