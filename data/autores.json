@@ -9,7 +9,7 @@
     "nacimiento": "1881",
     "fallecimiento": "1973",
     "origen": "Austria · Estados Unidos",
-    "resumen": "Jurista y filósofo del derecho, fundador del positivismo jurídico normativista. Concibió el derecho como un orden de normas jerarquizado y participó en la redacción de la Constitución austriaca de 1920, que incorporó el modelo de tribunal constitucional.",
+    "resumen": "Distingue la validez de una norma de su valoración moral y estudia el derecho como un orden normativo escalonado. También defendió la revisión judicial de la constitucionalidad y participó en el diseño de la Constitución austriaca de 1920.",
     "aportes": [
       {
         "rama": "Teoría del derecho",
@@ -31,20 +31,24 @@
     "obras": [
       {
         "titulo": "Esencia y valor de la democracia",
-        "anio": "1920"
+        "anio": "1920",
+        "id": "esencia-valor-democracia"
       },
       {
         "titulo": "Teoría general del Estado",
-        "anio": "1925"
+        "anio": "1925",
+        "id": "teoria-general-del-estado-kelsen"
       },
       {
         "titulo": "¿Quién debe ser el defensor de la Constitución?",
-        "anio": "1931"
+        "anio": "1931",
+        "id": "quien-debe-ser-defensor-constitucion-kelsen"
       },
       {
         "titulo": "Teoría pura del derecho",
         "anio": "1934",
-        "nota": "Primera edición; la segunda, muy ampliada, es de 1960."
+        "nota": "Primera edición; la segunda, muy ampliada, es de 1960.",
+        "id": "Teoría-pura-del-derecho"
       }
     ],
     "masInformacion": [
@@ -53,6 +57,18 @@
         "titulo": "Hans Kelsen — Encyclopaedia Britannica",
         "url": "https://www.britannica.com/biography/Hans-Kelsen",
         "descripcion": "Reseña biográfica y contexto histórico."
+      },
+      {
+        "tipo": "bibliografia",
+        "titulo": "Obras principales — Hans Kelsen-Institut",
+        "url": "https://www.kelseninstitut.at/hans-kelsen/werk/werke/",
+        "descripcion": "Selección bibliográfica del instituto dedicado a la obra de Kelsen."
+      },
+      {
+        "tipo": "sitio",
+        "titulo": "Hans Kelsen — Biografía académica, Universidad de Viena",
+        "url": "https://rechtsgeschichte.univie.ac.at/en/team/thomas-olechowski/research/kelsen-research/",
+        "descripcion": "Investigación biográfica e histórica sobre Kelsen y sus escritos."
       }
     ],
     "nacionalidad": "Austriaca y estadounidense"
@@ -67,7 +83,7 @@
     "nacimiento": "1888",
     "fallecimiento": "1985",
     "origen": "Alemania",
-    "resumen": "Jurista y teórico político alemán, figura central y muy controvertida del pensamiento político del siglo XX. Su adhesión al nacionalsocialismo desde 1933 condiciona de forma decisiva la recepción crítica de su obra.",
+    "resumen": "Su obra discute la soberanía, la excepción, la representación y los límites del liberalismo parlamentario. Su ingreso al Partido Nazi en 1933 y su colaboración con el régimen son parte indispensable de una lectura crítica de sus conceptos.",
     "aportes": [
       {
         "rama": "Teoría de la soberanía",
@@ -89,23 +105,28 @@
     "obras": [
       {
         "titulo": "La dictadura",
-        "anio": "1921"
+        "anio": "1921",
+        "id": "la-dictadura-schmitt"
       },
       {
         "titulo": "Teología política",
-        "anio": "1922"
+        "anio": "1922",
+        "id": "teologia-politica-schmitt"
       },
       {
         "titulo": "Teoría de la Constitución",
-        "anio": "1928"
+        "anio": "1928",
+        "id": "teoria-constitucion-schmitt"
       },
       {
         "titulo": "Legalidad y legitimidad",
-        "anio": "1932"
+        "anio": "1932",
+        "id": "legalidad-legitimidad-schmitt"
       },
       {
         "titulo": "El nomos de la tierra",
-        "anio": "1950"
+        "anio": "1950",
+        "id": "nomos-tierra-schmitt"
       }
     ],
     "masInformacion": [
@@ -114,6 +135,12 @@
         "titulo": "Carl Schmitt — Encyclopaedia Britannica",
         "url": "https://www.britannica.com/biography/Carl-Schmitt",
         "descripcion": "Reseña biográfica y contexto histórico."
+      },
+      {
+        "tipo": "sitio",
+        "titulo": "Carl Schmitt — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/schmitt/",
+        "descripcion": "Estudio académico de su teoría política, constitucional y jurídica."
       }
     ],
     "nacionalidad": "Alemana"
@@ -129,7 +156,7 @@
     "fallecimiento": "1527",
     "origen": "Florencia, Italia",
     "nacionalidad": "Florentina",
-    "resumen": "Diplomático e historiador florentino del Renacimiento. Analizó el poder, la organización republicana y las decisiones de gobierno desde la experiencia política de su tiempo.",
+    "resumen": "En El príncipe estudia los principados y la conservación del poder; en los Discursos analiza la libertad republicana, las instituciones y el conflicto político. Sus textos parten de casos históricos y de la experiencia diplomática florentina.",
     "aportes": [
       {
         "rama": "Ciencia política",
@@ -143,11 +170,13 @@
     "obras": [
       {
         "titulo": "El príncipe",
-        "anio": "1532"
+        "anio": "1532",
+        "id": "el-principe"
       },
       {
         "titulo": "Discursos sobre la primera década de Tito Livio",
-        "anio": "1531"
+        "anio": "1531",
+        "id": "discursos-tito-livio"
       }
     ],
     "masInformacion": [
@@ -156,6 +185,12 @@
         "titulo": "Niccolò Machiavelli — Stanford Encyclopedia of Philosophy",
         "url": "https://plato.stanford.edu/entries/machiavelli/",
         "descripcion": "Referencia biográfica y sobre su obra."
+      },
+      {
+        "tipo": "bibliografia",
+        "titulo": "El príncipe — Imprenta Nacional de Costa Rica",
+        "url": "https://www.imprentanacional.go.cr/editorialdigital/libros/literatura%20universal/el_principe_edincr.pdf",
+        "descripcion": "Edición digital en español de la obra; el tratado fue escrito en 1513 y publicado póstumamente en 1532."
       }
     ],
     "foto": "images/autores/nicolas-maquiavelo.jpg"
@@ -170,7 +205,7 @@
     "fallecimiento": "1993",
     "origen": "Ciudad de México, México",
     "nacionalidad": "Mexicana",
-    "resumen": "Jurista y filósofo mexicano especializado en filosofía del derecho, lógica jurídica y teoría de los valores. Fue profesor e investigador de la UNAM y miembro de El Colegio Nacional.",
+    "resumen": "Su producción articula la teoría general del derecho, la lógica jurídica y la axiología. Entre sus temas centrales figuran la norma, las fuentes, los conceptos jurídicos fundamentales y las técnicas de aplicación e interpretación del derecho.",
     "aportes": [
       {
         "rama": "Derecho",
@@ -184,15 +219,18 @@
     "obras": [
       {
         "titulo": "Introducción al estudio del derecho",
-        "anio": "1940"
+        "anio": "1940",
+        "id": "Introducción-al-estudio-del-derecho"
       },
       {
         "titulo": "Lógica del juicio jurídico",
-        "anio": "1955"
+        "anio": "1955",
+        "id": "logica-juicio-juridico"
       },
       {
         "titulo": "Filosofía del derecho",
-        "anio": "1974"
+        "anio": "1974",
+        "id": "filosofia-derecho-garcia-maynez"
       }
     ],
     "masInformacion": [
@@ -201,6 +239,12 @@
         "titulo": "Eduardo García Máynez — El Colegio Nacional",
         "url": "https://colnal.mx/integrantes/eduardo-garcia-maynez/",
         "descripcion": "Referencia biográfica y sobre su obra."
+      },
+      {
+        "tipo": "bibliografia",
+        "titulo": "Publicaciones indexadas — Dialnet",
+        "url": "https://dialnet.unirioja.es/servlet/autor?codigo=2000546",
+        "descripcion": "Catálogo bibliográfico de artículos y colaboraciones académicas."
       }
     ],
     "foto": "images/autores/eduardo-garcia-maynez.jpg"
@@ -216,7 +260,7 @@
     "fallecimiento": "",
     "origen": "Chota, Cajamarca, Perú",
     "nacionalidad": "Peruana",
-    "resumen": "Abogado y jurista peruano, profesor de Derecho Civil y exdecano de la Facultad de Derecho y Ciencia Política de la Universidad Nacional Mayor de San Marcos. Ha publicado sobre teoría general del derecho y derecho civil.",
+    "resumen": "Sus libros de teoría general y derecho civil se utilizan en la formación jurídica peruana. En Acto jurídico estudia la manifestación de voluntad, los requisitos de validez, las modalidades, la interpretación y las consecuencias de esta institución.",
     "aportes": [
       {
         "rama": "Derecho",
@@ -226,11 +270,13 @@
     "obras": [
       {
         "titulo": "Introducción al derecho",
-        "anio": "2015"
+        "anio": "2015",
+        "id": "introduccion-derecho-anibal-torres"
       },
       {
         "titulo": "Acto jurídico",
-        "anio": "2018"
+        "anio": "2018",
+        "id": "acto-juridico-anibal-torres"
       }
     ],
     "masInformacion": [
@@ -239,6 +285,12 @@
         "titulo": "Perfil profesional — Congreso de la República del Perú",
         "url": "https://www2.congreso.gob.pe/sicr/cendocbib/con5_uibd.nsf/0A1C52AA13079DC9052587F1007D2AEE/$FILE/GABINETETORRESPerfiles20220208.pdf",
         "descripcion": "Referencia biográfica y sobre su obra."
+      },
+      {
+        "tipo": "bibliografia",
+        "titulo": "Acto jurídico — Jurista Editores",
+        "url": "https://juristaeditores.pe/producto/acto-juridico-2-tomos-2/",
+        "descripcion": "Ficha editorial de la obra civilista de Torres Vásquez y sus ediciones."
       }
     ],
     "foto": "images/autores/anibal-torres-vasquez.jpg"
@@ -252,7 +304,7 @@
     "fallecimiento": "347 a. C.",
     "origen": "Atenas, Grecia",
     "nacionalidad": "Ateniense",
-    "resumen": "Filósofo ateniense y fundador de la Academia. Sus diálogos examinan cuestiones de justicia, conocimiento, ética y organización política.",
+    "resumen": "Escribió diálogos en los que Sócrates suele conducir la discusión. La República examina la justicia, la educación y la organización de la ciudad; otros diálogos exploran el amor, el conocimiento, la virtud y las leyes.",
     "aportes": [
       {
         "rama": "Filosofía",
@@ -266,15 +318,18 @@
     "obras": [
       {
         "titulo": "La República",
-        "anio": "c. 375 a. C."
+        "anio": "c. 375 a. C.",
+        "id": "la-republica"
       },
       {
         "titulo": "El banquete",
-        "anio": "c. 385–370 a. C."
+        "anio": "c. 385–370 a. C.",
+        "id": "el-banquete-platon"
       },
       {
         "titulo": "Las leyes",
-        "anio": "póstuma"
+        "anio": "póstuma",
+        "id": "las-leyes-platon"
       }
     ],
     "masInformacion": [
@@ -283,6 +338,12 @@
         "titulo": "Plato — Stanford Encyclopedia of Philosophy",
         "url": "https://plato.stanford.edu/entries/plato/",
         "descripcion": "Referencia biográfica y sobre su obra."
+      },
+      {
+        "tipo": "bibliografia",
+        "titulo": "Diálogos de Platón — Perseus Digital Library",
+        "url": "https://www.perseus.tufts.edu/hopper/searchresults?q=Plato",
+        "descripcion": "Catálogo de textos clásicos en el proyecto de la Universidad Tufts."
       }
     ],
     "foto": "images/autores/platon.jfif"
@@ -298,7 +359,7 @@
     "fallecimiento": "1920",
     "origen": "Erfurt, Alemania",
     "nacionalidad": "Alemana",
-    "resumen": "Sociólogo y economista alemán, referente de la sociología comprensiva. Estudió la acción social, la autoridad, la burocracia y la relación entre religión y vida económica.",
+    "resumen": "Desarrolló herramientas para comprender el sentido de la acción social y estudió la racionalización, la burocracia y las formas de dominación legítima. La ética protestante y el espíritu del capitalismo analiza relaciones históricas entre prácticas religiosas y conducta económica.",
     "aportes": [
       {
         "rama": "Sociología",
@@ -316,11 +377,13 @@
     "obras": [
       {
         "titulo": "La ética protestante y el espíritu del capitalismo",
-        "anio": "1904–1905"
+        "anio": "1904–1905",
+        "id": "etica-protestante-weber"
       },
       {
         "titulo": "Economía y sociedad",
-        "anio": "1922"
+        "anio": "1922",
+        "id": "economia-sociedad-weber"
       }
     ],
     "masInformacion": [
@@ -329,6 +392,12 @@
         "titulo": "Max Weber — Encyclopaedia Britannica",
         "url": "https://www.britannica.com/biography/Max-Weber-German-sociologist",
         "descripcion": "Referencia biográfica y sobre su obra."
+      },
+      {
+        "tipo": "sitio",
+        "titulo": "Max Weber — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/weber/",
+        "descripcion": "Estudio académico de la sociología, política y metodología de Weber."
       }
     ],
     "foto": "images/autores/max-weber.jpg"
@@ -343,7 +412,7 @@
     "fallecimiento": "2004",
     "origen": "Turín, Italia",
     "nacionalidad": "Italiana",
-    "resumen": "Filósofo italiano dedicado a la teoría del derecho, la democracia y el pensamiento político. Su obra conecta el análisis de las normas jurídicas con las instituciones y la vida democrática.",
+    "resumen": "Su trabajo analítico aborda la estructura de las normas y de los ordenamientos jurídicos, así como la democracia, los derechos y las reglas del poder. Vinculó el análisis conceptual con la defensa de instituciones democráticas y del debate público.",
     "aportes": [
       {
         "rama": "Derecho",
@@ -357,15 +426,18 @@
     "obras": [
       {
         "titulo": "Teoría de la norma jurídica",
-        "anio": "1958"
+        "anio": "1958",
+        "id": "teoria-norma-juridica-bobbio"
       },
       {
         "titulo": "Teoría del ordenamiento jurídico",
-        "anio": "1960"
+        "anio": "1960",
+        "id": "teoria-ordenamiento-juridico-bobbio"
       },
       {
         "titulo": "El futuro de la democracia",
-        "anio": "1984"
+        "anio": "1984",
+        "id": "futuro-democracia-bobbio"
       }
     ],
     "masInformacion": [
@@ -374,6 +446,18 @@
         "titulo": "Norberto Bobbio — Encyclopaedia Britannica",
         "url": "https://www.britannica.com/biography/Norberto-Bobbio",
         "descripcion": "Referencia biográfica y sobre su obra."
+      },
+      {
+        "tipo": "sitio",
+        "titulo": "Norberto Bobbio — Enciclopedia Treccani",
+        "url": "https://www.treccani.it/enciclopedia/norberto-bobbio/",
+        "descripcion": "Biografía y bibliografía de referencia sobre su teoría jurídica y política."
+      },
+      {
+        "tipo": "sitio",
+        "titulo": "Norberto Bobbio — Routledge Encyclopedia of Philosophy",
+        "url": "https://www.rep.routledge.com/articles/biographical/bobbio-norberto-1909-2004/v-1",
+        "descripcion": "Entrada académica sobre su filosofía del derecho y del Estado."
       }
     ],
     "foto": "images/autores/norberto-bobio.jfif"
@@ -387,7 +471,7 @@
     "fallecimiento": "1917",
     "origen": "Épinal, Francia",
     "nacionalidad": "Francesa",
-    "resumen": "Sociólogo francés que contribuyó a establecer la sociología como disciplina académica. Estudió los hechos sociales, la solidaridad, la división del trabajo y las instituciones.",
+    "resumen": "Propuso estudiar los hechos sociales como realidades colectivas y comparables. Analizó cómo la división del trabajo transforma la solidaridad, cómo se construyen las reglas del método sociológico y cómo se relacionan integración social y suicidio.",
     "aportes": [
       {
         "rama": "Sociología",
@@ -397,15 +481,18 @@
     "obras": [
       {
         "titulo": "La división del trabajo social",
-        "anio": "1893"
+        "anio": "1893",
+        "id": "division-trabajo-durkheim"
       },
       {
         "titulo": "Las reglas del método sociológico",
-        "anio": "1895"
+        "anio": "1895",
+        "id": "reglas-metodo-durkheim"
       },
       {
         "titulo": "El suicidio",
-        "anio": "1897"
+        "anio": "1897",
+        "id": "suicidio-durkheim"
       }
     ],
     "masInformacion": [
@@ -414,6 +501,12 @@
         "titulo": "Émile Durkheim — Internet Encyclopedia of Philosophy",
         "url": "https://iep.utm.edu/emile-durkheim/",
         "descripcion": "Referencia biográfica y sobre su obra."
+      },
+      {
+        "tipo": "bibliografia",
+        "titulo": "La división del trabajo en la sociedad — Berkeley Law Library",
+        "url": "https://lawcat.berkeley.edu/record/1174065",
+        "descripcion": "Registro académico de la edición inglesa de su obra de 1893 y su contenido."
       }
     ],
     "foto": "images/autores/emile-durkheim.jpg"
@@ -429,7 +522,7 @@
     "fallecimiento": "1883",
     "origen": "Tréveris, Prusia (actual Alemania)",
     "nacionalidad": "Alemana",
-    "resumen": "Filósofo y economista alemán cuya crítica de la sociedad capitalista influyó en la teoría social, la historia y los movimientos políticos. Trabajó con Friedrich Engels en varios textos fundamentales.",
+    "resumen": "Su crítica de la economía política estudia el capitalismo, el trabajo, las clases sociales y la acumulación. Escribió varias obras junto con Friedrich Engels; El capital desarrolla su análisis de la producción capitalista y el Manifiesto presenta una intervención política conjunta.",
     "aportes": [
       {
         "rama": "Sociología",
@@ -447,11 +540,13 @@
     "obras": [
       {
         "titulo": "Manifiesto del Partido Comunista",
-        "anio": "1848"
+        "anio": "1848",
+        "id": "manifiesto-comunista-marx-engels"
       },
       {
         "titulo": "El capital, tomo I",
-        "anio": "1867"
+        "anio": "1867",
+        "id": "capital-tomo-i-marx"
       }
     ],
     "masInformacion": [
@@ -460,6 +555,12 @@
         "titulo": "Karl Marx — Stanford Encyclopedia of Philosophy",
         "url": "https://plato.stanford.edu/entries/marx/",
         "descripcion": "Referencia biográfica y sobre su obra."
+      },
+      {
+        "tipo": "bibliografia",
+        "titulo": "Manifiesto del Partido Comunista — University of Pennsylvania Libraries",
+        "url": "https://onlinebooks.library.upenn.edu/webbin/gutbook/lookup?num=61",
+        "descripcion": "Registro bibliográfico con opciones de lectura del texto conjunto de Karl Marx y Friedrich Engels."
       }
     ],
     "foto": "images/autores/karl-marx.jfif"
@@ -474,7 +575,7 @@
     "fallecimiento": "1790",
     "origen": "Kirkcaldy, Escocia",
     "nacionalidad": "Escocesa",
-    "resumen": "Filósofo moral y economista escocés de la Ilustración. Sus obras estudian la conducta moral, el intercambio y las condiciones institucionales de la prosperidad.",
+    "resumen": "Su filosofía moral estudia la simpatía y los juicios de los espectadores imparciales; su economía política examina la división del trabajo, los mercados y las instituciones. La riqueza de las naciones no reduce su pensamiento a una defensa irrestricta del mercado.",
     "aportes": [
       {
         "rama": "Economía",
@@ -484,11 +585,13 @@
     "obras": [
       {
         "titulo": "Teoría de los sentimientos morales",
-        "anio": "1759"
+        "anio": "1759",
+        "id": "sentimientos-morales-smith"
       },
       {
         "titulo": "Investigación sobre la naturaleza y causas de la riqueza de las naciones",
-        "anio": "1776"
+        "anio": "1776",
+        "id": "riqueza-naciones-smith"
       }
     ],
     "masInformacion": [
@@ -497,6 +600,12 @@
         "titulo": "Adam Smith — Encyclopaedia Britannica",
         "url": "https://www.britannica.com/money/Adam-Smith",
         "descripcion": "Referencia biográfica y sobre su obra."
+      },
+      {
+        "tipo": "sitio",
+        "titulo": "Adam Smith’s Moral and Political Philosophy — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/smith-moral-political/",
+        "descripcion": "Análisis académico de su filosofía moral y economía política."
       }
     ],
     "foto": "images/autores/adam-smith.jpg"
@@ -510,7 +619,7 @@
     "fallecimiento": "1946",
     "origen": "Cambridge, Inglaterra",
     "nacionalidad": "Británica",
-    "resumen": "Economista británico que transformó el debate sobre el empleo, la producción y la política económica. Sus propuestas dieron origen a una influyente corriente de macroeconomía.",
+    "resumen": "Analizó los efectos de la incertidumbre, la inversión y la demanda agregada sobre el empleo y la producción. Su Teoría general cuestionó que los mercados garanticen por sí solos el pleno empleo y dio forma a debates centrales de la macroeconomía moderna.",
     "aportes": [
       {
         "rama": "Economía",
@@ -520,11 +629,13 @@
     "obras": [
       {
         "titulo": "Las consecuencias económicas de la paz",
-        "anio": "1919"
+        "anio": "1919",
+        "id": "consecuencias-paz-keynes"
       },
       {
         "titulo": "Teoría general del empleo, el interés y el dinero",
-        "anio": "1936"
+        "anio": "1936",
+        "id": "teoria-general-keynes"
       }
     ],
     "masInformacion": [
@@ -533,6 +644,18 @@
         "titulo": "John Maynard Keynes — Encyclopaedia Britannica",
         "url": "https://www.britannica.com/money/John-Maynard-Keynes",
         "descripcion": "Referencia biográfica y sobre su obra."
+      },
+      {
+        "tipo": "sitio",
+        "titulo": "John Maynard Keynes — Routledge Encyclopedia of Modernism",
+        "url": "https://www.rem.routledge.com/articles/keynes-john-maynard-1883-1946",
+        "descripcion": "Perfil académico sobre la trayectoria intelectual de Keynes."
+      },
+      {
+        "tipo": "bibliografia",
+        "titulo": "The Collected Writings of John Maynard Keynes — Cambridge University Press",
+        "url": "https://www.cambridge.org/core/books/collected-writings-of-john-maynard-keynes/keynes-as-an-investor/77FA917A90CACFF2B9FC95983D17C024",
+        "descripcion": "Capítulo de la edición académica de sus escritos recopilados, con referencia a su trabajo intelectual y económico."
       }
     ],
     "foto": "images/autores/john-maynard-keynes.jpg"
@@ -546,7 +669,7 @@
     "fallecimiento": "322 a. C.",
     "origen": "Estagira, Macedonia antigua",
     "nacionalidad": "Griega",
-    "resumen": "Filósofo griego, alumno de Platón y tutor de Alejandro Magno. Escribió sobre lógica, ética, política, naturaleza y conocimiento, con influencia duradera en múltiples disciplinas.",
+    "resumen": "Fundó el Liceo y trató cuestiones de lógica, naturaleza, ética y política. La Ética a Nicómaco estudia la virtud y la vida buena; la Política examina la ciudad, las constituciones y las condiciones de la vida común.",
     "aportes": [
       {
         "rama": "Filosofía",
@@ -560,11 +683,13 @@
     "obras": [
       {
         "titulo": "Ética a Nicómaco",
-        "anio": "c. 340 a. C."
+        "anio": "c. 340 a. C.",
+        "id": "etica-nicomaco-aristoteles"
       },
       {
         "titulo": "Política",
-        "anio": "siglo IV a. C."
+        "anio": "siglo IV a. C.",
+        "id": "politica-aristoteles"
       }
     ],
     "masInformacion": [
@@ -573,6 +698,12 @@
         "titulo": "Aristotle — Stanford Encyclopedia of Philosophy",
         "url": "https://plato.stanford.edu/entries/aristotle/",
         "descripcion": "Referencia biográfica y sobre su obra."
+      },
+      {
+        "tipo": "sitio",
+        "titulo": "Aristotle’s Political Theory — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/aristotle-politics/",
+        "descripcion": "Estudio académico de la Política y su relación con la ética y la constitución."
       }
     ],
     "foto": "images/autores/aristoteles.jpg"
@@ -586,7 +717,7 @@
     "fallecimiento": "c. 425 a. C.",
     "origen": "Halicarnaso, Asia Menor",
     "nacionalidad": "Griega",
-    "resumen": "Historiador griego cuya obra conservada narra las guerras entre griegos y persas y recoge relatos sobre los pueblos y territorios del mundo antiguo.",
+    "resumen": "En los nueve libros de Historias narra los conflictos entre griegos y persas y reúne relatos sobre pueblos y costumbres. Expone versiones distintas de los acontecimientos, por lo que su obra también es una fuente para estudiar cómo se narraba el pasado en la Antigüedad.",
     "aportes": [
       {
         "rama": "Historia",
@@ -596,7 +727,8 @@
     "obras": [
       {
         "titulo": "Historias",
-        "anio": "siglo V a. C."
+        "anio": "siglo V a. C.",
+        "id": "historias-herodoto"
       }
     ],
     "masInformacion": [
@@ -605,6 +737,12 @@
         "titulo": "Herodotus — Oxford Bibliographies",
         "url": "https://academic.oup.com/reference/62365/reference-article-abstract/554634217",
         "descripcion": "Referencia biográfica y sobre su obra."
+      },
+      {
+        "tipo": "bibliografia",
+        "titulo": "Historias de Heródoto — Perseus Digital Library",
+        "url": "https://mouseia.org/texts/herodotus",
+        "descripcion": "Texto griego y traducción de dominio público alojados en el proyecto Perseus de Tufts."
       }
     ],
     "foto": "images/autores/herodoto.jfif"
@@ -619,7 +757,7 @@
     "fallecimiento": "1975",
     "origen": "Linden, Alemania",
     "nacionalidad": "Alemana y estadounidense",
-    "resumen": "Filósofa política de origen alemán, posteriormente ciudadana estadounidense. Analizó el totalitarismo, la revolución, la libertad y las formas de participación en la vida pública.",
+    "resumen": "Analizó el totalitarismo, la acción, la libertad y la vida pública. Sus libros plantean problemas distintos: Los orígenes del totalitarismo estudia ese fenómeno político, La condición humana distingue actividades de la vida activa y Sobre la revolución compara experiencias revolucionarias.",
     "aportes": [
       {
         "rama": "Ciencia política",
@@ -633,15 +771,18 @@
     "obras": [
       {
         "titulo": "Los orígenes del totalitarismo",
-        "anio": "1951"
+        "anio": "1951",
+        "id": "origenes-totalitarismo-arendt"
       },
       {
         "titulo": "La condición humana",
-        "anio": "1958"
+        "anio": "1958",
+        "id": "condicion-humana-arendt"
       },
       {
         "titulo": "Sobre la revolución",
-        "anio": "1963"
+        "anio": "1963",
+        "id": "sobre-la-revolucion-arendt"
       }
     ],
     "masInformacion": [
@@ -650,6 +791,12 @@
         "titulo": "Hannah Arendt — Stanford Encyclopedia of Philosophy",
         "url": "https://plato.stanford.edu/entries/arendt/",
         "descripcion": "Referencia biográfica y sobre su obra."
+      },
+      {
+        "tipo": "bibliografia",
+        "titulo": "Hannah Arendt Papers — Library of Congress",
+        "url": "https://www.loc.gov/collections/hannah-arendt-papers/about-this-collection/",
+        "descripcion": "Descripción del archivo de manuscritos, correspondencia y documentos de Arendt conservado por la Biblioteca del Congreso."
       }
     ],
     "foto": "images/autores/hannah-arendt.jpg"
@@ -664,7 +811,7 @@
     "fallecimiento": "1704",
     "origen": "Wrington, Inglaterra",
     "nacionalidad": "Inglesa",
-    "resumen": "Filósofo inglés cuyos escritos sobre conocimiento, tolerancia y gobierno influyeron en el liberalismo político moderno. Defendió límites al poder y el consentimiento de los gobernados.",
+    "resumen": "En el Ensayo estudia los límites y el origen experiencial del conocimiento; en los Dos tratados sobre el gobierno desarrolla argumentos sobre derechos, consentimiento y autoridad política. Sus textos son centrales para comprender el liberalismo moderno, aunque su legado se estudia junto con sus contradicciones históricas.",
     "aportes": [
       {
         "rama": "Filosofía",
@@ -678,11 +825,13 @@
     "obras": [
       {
         "titulo": "Ensayo sobre el entendimiento humano",
-        "anio": "1689"
+        "anio": "1689",
+        "id": "ensayo-entendimiento-locke"
       },
       {
         "titulo": "Segundo tratado sobre el gobierno civil",
-        "anio": "1689"
+        "anio": "1689",
+        "id": "segundo-tratado-locke"
       }
     ],
     "masInformacion": [
@@ -691,6 +840,12 @@
         "titulo": "John Locke — Stanford Encyclopedia of Philosophy",
         "url": "https://plato.stanford.edu/entries/locke/",
         "descripcion": "Referencia biográfica y sobre su obra."
+      },
+      {
+        "tipo": "sitio",
+        "titulo": "Locke’s Political Philosophy — Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/locke-political/",
+        "descripcion": "Análisis académico de sus ideas sobre derechos, gobierno y consentimiento."
       }
     ],
     "foto": "images/autores/jhon-locke.jfif"
@@ -705,7 +860,7 @@
     "fallecimiento": "1778",
     "origen": "Ginebra, República de Ginebra",
     "nacionalidad": "Ginebrina",
-    "resumen": "Filósofo y escritor ginebrino de la Ilustración. Sus reflexiones sobre desigualdad, educación y soberanía popular influyeron en la filosofía política moderna.",
+    "resumen": "Escribió sobre la desigualdad, la educación y la legitimidad política. El contrato social examina cómo puede constituirse una comunidad política legítima; Emilio presenta una teoría de la educación y el Discurso sobre la desigualdad reconstruye el origen de las diferencias sociales.",
     "aportes": [
       {
         "rama": "Ciencia política",
@@ -719,15 +874,18 @@
     "obras": [
       {
         "titulo": "El contrato social",
-        "anio": "1762"
+        "anio": "1762",
+        "id": "contrato-social-rousseau"
       },
       {
         "titulo": "Discurso sobre el origen y los fundamentos de la desigualdad entre los hombres",
-        "anio": "1755"
+        "anio": "1755",
+        "id": "discurso-desigualdad-rousseau"
       },
       {
         "titulo": "Emilio, o De la educación",
-        "anio": "1762"
+        "anio": "1762",
+        "id": "emilio-rousseau"
       }
     ],
     "masInformacion": [
@@ -736,8 +894,15 @@
         "titulo": "Jean-Jacques Rousseau — Stanford Encyclopedia of Philosophy",
         "url": "https://plato.stanford.edu/entries/rousseau/",
         "descripcion": "Referencia biográfica y sobre su obra."
+      },
+      {
+        "tipo": "bibliografia",
+        "titulo": "Rousseau Online — ARTFL Project, University of Chicago",
+        "url": "https://artfl-project.uchicago.edu/rousseau-online",
+        "descripcion": "Edición digital consultable de las obras reunidas de Rousseau, con acceso a imágenes de la edición histórica."
       }
     ],
     "foto": "images/autores/jean-jacques-rousseau.jpg"
   }
 }
+
